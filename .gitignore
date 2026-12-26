@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+
+# Media files and indexing output/cache (never commit local media)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4v
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+.media_index_cache/
+records.json
+rec_*.json
+
+# Tooling/runtime leftovers, not project code
+.github/modernize/
